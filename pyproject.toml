@@ -19,7 +19,7 @@ dependencies = [
 
 
 [tool.setuptools.packages.find]
-include = ["gdtch"]
+include = ["gdtch*"]
 
 [tool.uv]
 package = true
