@@ -10,11 +10,16 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "beautifulsoup4>=4.13.4",
+    # Transitive via beautifulsoup4: floor for security fixes
+    "soupsieve>=4.0.0",
     "colorama>=0.4.6",
     "cssutils>=2.11.1",
-    "lxml>=5.4.0",
+    "lxml>=6.1.0",
 ]
 
 
 [tool.setuptools.packages.find]
 include = ["gdtch"]
+
+[tool.uv]
+package = true
